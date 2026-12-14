@@ -11,7 +11,7 @@ A job-search copilot for students, built in Python with scikit-learn and Streaml
 - **What do I send?** It builds a **one-page resume and a cover letter tailored to the job, with no invented skills.**
 - **Who do I contact?** It shows the people at the company to reach out to for a referral.
 
-> **Try it:** run it locally in 5 minutes (below), or deploy your own free copy on Streamlit Community Cloud with the steps in [Share a live link](#share-a-live-link-free-about-10-minutes).
+> 🔗 **Try it live: [wegotyourback.streamlit.app](https://wegotyourback.streamlit.app)**. Click *Try a demo student*, no sign-up needed. Or run it locally in 5 minutes (below).
 
 ![WEgotyourBack home screen](screens/1_profile.png)
 
