@@ -1,0 +1,14 @@
+Business Intelligence Analyst
+Crestview Analytics Group (sample posting) - Boston, MA (Hybrid)
+
+About us: Crestview is a growing consulting firm that helps mid-size companies use their data.
+
+What you'll do:
+- Build and maintain Tableau and Power BI dashboards for client operations and finance teams
+- Write SQL to pull, clean and join data from multiple sources; ensure data quality
+- Run analyses in Python or R and present insights to client stakeholders
+- Support market research and competitor analysis for new client proposals
+- Explore how generative AI / LLM tools can speed up reporting, and test where they go wrong
+
+Requirements: SQL, Tableau, Power BI, Python or R, Excel (pivot tables), strong communication. Experience with Jira is a plus.
+Salary range: $70,000 - $85,000. Apply through our careers page.

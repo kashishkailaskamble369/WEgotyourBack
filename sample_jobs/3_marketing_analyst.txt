@@ -1,0 +1,14 @@
+Marketing Analytics Associate
+Lumen Goods (sample posting) - New York, NY
+
+Lumen Goods is a fast-growing consumer brand. Our growth team is hiring a Marketing Analytics Associate to measure campaign performance and help us spend smarter.
+
+What you'll do:
+- Run A/B testing and experimentation on paid social, email and landing pages
+- Build customer segmentation to personalize campaigns
+- Report marketing analytics in Looker and Google Analytics
+- Use SQL and Python to analyze customer data
+- Tell a clear story with data for leadership
+
+Requirements: SQL, Python, A/B testing, Google Analytics, data storytelling, Excel.
+Salary range: $70,000 - $85,000. Apply on our website.

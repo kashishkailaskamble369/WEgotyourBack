@@ -1,0 +1,20 @@
+Fictional Job Listing | Junior Healthcare Data Analyst
+Company · Harborline Health Analytics
+Location · Boston, MA · Hybrid, 3 days onsite
+Employment · Full-time
+Start date · June 2027
+Salary · $70,000–$82,000 per year
+About the role
+Harborline Health Analytics helps outpatient clinics understand where patients encounter delays in getting care. As a Junior Healthcare Data Analyst, you'll work with clinic managers to answer questions like which appointment types have the longest wait times, where no-shows are increasing, and whether scheduling changes are helping.
+What you'll do
+- Use SQL to pull, join, and validate appointment and scheduling data.
+- Build Tableau or Power BI dashboards that track wait times, no-show rates, and appointment availability.
+- Use Excel, Python, or R to investigate patterns across clinics and compare outcomes before and after scheduling changes.
+- Present findings to clinic managers and explain how data quality affects what they can conclude.
+What we’re looking for
+- A bachelor’s or master’s degree in business analytics, statistics, public health, or a related field. May 2027 graduates are welcome.
+- Working knowledge of SQL and experience creating a dashboard in Tableau or Power BI.
+- Ability to explain an analysis clearly to a nontechnical audience.
+- Experience from coursework, capstones, internships, or personal projects counts. Healthcare experience is a plus.
+How to apply
+For a mock application, submit a résumé and a short paragraph about a project where you turned messy data into a finding someone could act on.

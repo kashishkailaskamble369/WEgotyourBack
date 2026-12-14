@@ -1,0 +1,14 @@
+Dear Hiring Manager,
+
+I'm excited to apply for the Senior Business Intelligence Analyst position at Recorded Future. I'm an MS Business Analytics student at Sample University, and the role's focus on data visualization and Tableau is exactly the kind of work I want to do next. What drew me in was this line from your posting: “join the Product Insights team to support Customer Success, reducing churn and driving revenue growth through data analysis.” That is the kind of problem I enjoy working on.
+
+As a Supply Chain Analyst at Sample Manufacturing Co., I built a demand forecast for 300+ SKUs with time series models, cutting stockouts and excess inventory. I also wrote Postgres queries to merge SAP order, shipping and inventory data into one weekly report. And as a Graduate Field Consultant at Field consulting project, I built a financial model and market sizing for a new energy-management service line.
+
+I've also taken on projects that look a lot like this role. In my ER Wait-Time Dashboard project, using PowerBI and SQL, I built a PowerBI dashboard showing emergency room wait times by hour and department. In my Customer Segmentation for a D2C Brand project, using Python and k-means, I grouped 20,000 customers into 4 segments with k-means clustering.
+
+For Recorded Future, that means I can contribute from day one in data visualization and Tableau. I'm also building my skills in churn and customer analytics and DOMO, which I know matter for this role, and I'm working on them actively.
+
+I'd welcome the chance to talk about how I can support your team at Recorded Future. Thank you for your time and consideration.
+
+Sincerely,
+Aarav Mehta

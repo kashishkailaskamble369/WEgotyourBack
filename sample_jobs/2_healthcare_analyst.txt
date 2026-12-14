@@ -1,0 +1,16 @@
+Healthcare Data Analyst
+Northbridge Medical Center (sample posting) - Boston, MA (Hybrid)
+
+About us: Northbridge Medical Center is a university-affiliated teaching hospital serving Greater Boston.
+
+Role: Join our Care Quality Analytics team to turn clinical data into insights that improve patient outcomes. You will build dashboards on patient flow and hospital readmissions, support predictive modeling projects, and present findings to clinical stakeholders.
+
+Requirements:
+- Bachelor's or Master's degree in analytics, statistics, public health or related field
+- Strong SQL skills and experience with Python or R
+- Experience building dashboards in Tableau or Power BI
+- Familiarity with healthcare data (EHR/Epic, claims data) and HIPAA
+- Experience with predictive modeling and statistics
+- Clear communication with non-technical stakeholders
+
+Salary range: $72,000 - $88,000. Apply through our careers page.

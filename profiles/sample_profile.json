@@ -1,0 +1,133 @@
+{
+  "name": "Aarav Mehta",
+  "contact": [
+    "aarav.mehta@university.edu",
+    "(555) 010-2034",
+    "linkedin.com/in/aaravmehta",
+    "Boston, MA"
+  ],
+  "degree_short": "MS Business Analytics",
+  "summary_template": "{degree} student who turns messy data into decisions, with hands-on work in {skills}.",
+  "headline_skills": [
+    "Python",
+    "SQL",
+    "Power BI",
+    "Machine learning"
+  ],
+  "education": [
+    {
+      "degree": "MS, Business Analytics",
+      "school": "Sample University",
+      "dates": "Jan 2026 - May 2027",
+      "details": "Coursework: Machine Learning, Econometrics, Data Management (SQL), Generative AI for Business"
+    },
+    {
+      "degree": "BE, Industrial Engineering",
+      "school": "Sample Institute of Technology",
+      "dates": "2018 - 2022"
+    }
+  ],
+  "skills": [
+    "Python (pandas, scikit-learn)",
+    "SQL",
+    "Power BI",
+    "Tableau",
+    "Excel",
+    "Statistics",
+    "Forecasting",
+    "Machine learning",
+    "UiPath",
+    "Git",
+    "Stakeholder communication"
+  ],
+  "experience": [
+    {
+      "title": "Supply Chain Analyst",
+      "org": "Sample Manufacturing Co.",
+      "dates": "2022 - 2025",
+      "tools": "SQL, Excel, PowerBI, SAP",
+      "bullets": [
+        "Built a demand forecast for 300+ SKUs with time series models, cutting stockouts and excess inventory",
+        "Wrote Postgres queries to merge SAP order, shipping and inventory data into one weekly report",
+        "Designed PowerBI dashboards used by procurement and logistics managers to track supplier delays",
+        "Presented findings to plant leadership and stakeholders, leading to a new reorder-point policy"
+      ],
+      "location": "Boston, MA"
+    },
+    {
+      "title": "Graduate Field Consultant",
+      "org": "Field consulting project (sample client)",
+      "dates": "Fall 2026",
+      "tools": "Excel, financial modeling, market research",
+      "bullets": [
+        "Built a financial model and market sizing for a new energy-management service line",
+        "Interviewed stakeholders and presented recommendations to the client's strategy team"
+      ],
+      "location": "Boston, MA"
+    }
+  ],
+  "projects": [
+    {
+      "title": "Hospital Readmission Risk Model",
+      "tools": "Python, scikit-learn, SQL",
+      "bullets": [
+        "Trained an ML model on de-identified patient data to rank patients by 30-day readmission risk",
+        "Cleaned and joined admissions and discharge tables in SQL; explained risk drivers for care teams"
+      ]
+    },
+    {
+      "title": "ER Wait-Time Dashboard",
+      "tools": "PowerBI, SQL",
+      "bullets": [
+        "Built a PowerBI dashboard showing emergency room wait times by hour and department",
+        "Used hospital patient-flow data to show where patients wait longest"
+      ]
+    },
+    {
+      "title": "Instagram Campaign A/B Test",
+      "tools": "Python, statistics",
+      "bullets": [
+        "Designed and analyzed an A/B test of two ad versions with hypothesis testing",
+        "Reported campaign performance and the winning version to the marketing team"
+      ]
+    },
+    {
+      "title": "Customer Segmentation for a D2C Brand",
+      "tools": "Python, k-means",
+      "bullets": [
+        "Grouped 20,000 customers into 4 segments with k-means clustering",
+        "Wrote a message strategy for each segment for email and paid social"
+      ]
+    },
+    {
+      "title": "Invoice Processing Automation",
+      "tools": "UiPath, Python",
+      "bullets": [
+        "Automated invoice data entry from PDFs with UiPath, removing manual typing for the finance team"
+      ]
+    },
+    {
+      "title": "Supplier Delay Early-Warning Model",
+      "tools": "Python, scikit-learn",
+      "bullets": [
+        "Built an ML classifier that flags late supplier shipments a week ahead using order and logistics data",
+        "Explained the top delay drivers to procurement to guide sourcing decisions"
+      ]
+    }
+  ],
+  "leadership": [
+    {
+      "title": "Treasurer",
+      "org": "Graduate Analytics Club",
+      "dates": "2026 - present",
+      "bullets": [
+        "Managed the club budget and reported spending to the board each month"
+      ]
+    }
+  ],
+  "skill_groups": {
+    "Programming & data": "Python (pandas, scikit-learn), SQL, Git",
+    "BI tools": "Power BI, Tableau, Excel",
+    "Methods": "Statistics, forecasting, machine learning, UiPath automation"
+  }
+}

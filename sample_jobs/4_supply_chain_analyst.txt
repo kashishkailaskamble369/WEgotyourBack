@@ -1,0 +1,13 @@
+Supply Chain Data Analyst
+Harborline Distribution (sample posting) - Waltham, MA
+
+We are a regional distributor looking for a Supply Chain Data Analyst to improve inventory management and supplier performance.
+
+Responsibilities:
+- Build demand forecasting models and maintain inventory dashboards in Power BI
+- Analyze logistics, procurement and supplier on-time delivery data in SQL
+- Work with SAP / ERP data and support process improvement projects
+- Present recommendations to operations stakeholders
+
+Requirements: SQL, Power BI, Excel (pivot tables), forecasting, SAP experience a plus, Lean / Six Sigma a plus.
+Salary range: $68,000 - $82,000. Apply on our careers site.

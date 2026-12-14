@@ -1,0 +1,14 @@
+Dear Hiring Manager,
+
+I'm excited to apply for the Business Intelligence Analyst position at Crestview Analytics Group. I'm an MS Business Analytics student at Sample University, and the role's focus on Tableau, Power BI and data visualization is exactly the kind of work I want to do next. What drew me in was this line from your posting: “build and maintain Tableau and Power BI dashboards for client operations and finance teams.” That is the kind of problem I enjoy working on.
+
+As a Graduate Field Consultant at Field consulting project, I built a financial model and market sizing for a new energy-management service line. I also interviewed stakeholders and presented recommendations to the client's strategy team. And as a Supply Chain Analyst at Sample Manufacturing Co., I built a demand forecast for 300+ SKUs with time series models, cutting stockouts and excess inventory.
+
+I've also taken on projects that look a lot like this role. In my Hospital Readmission Risk Model project, using Python, scikit-learn and SQL, I trained an ML model on de-identified patient data to rank patients by 30-day readmission risk. In my ER Wait-Time Dashboard project, using Power BI and SQL, I built a Power BI dashboard showing emergency room wait times by hour and department.
+
+For Crestview Analytics Group, that means I can contribute from day one in Tableau, Power BI, data visualization, SQL and Python. I'm also building my skills in Advanced Excel and data cleaning, which I know matter for this role, and I'm working on them actively.
+
+I'd welcome the chance to talk about how I can support your team at Crestview Analytics Group. Thank you for your time and consideration.
+
+Sincerely,
+Aarav Mehta

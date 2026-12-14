@@ -1,0 +1,24 @@
+Business Intelligence Analyst
+Dana-Farber Cancer Institute - Boston, MA (Hybrid, 2-3 days onsite)
+
+Job Ref JR-279. Operations. Full time.
+Salary range: $81,600 - $92,300 per year, based on market pay structures.
+
+Overview: The Business Intelligence Analyst delivers BI project tasks on time with minimal supervision. Depending on skills and goals, the work may focus on business consulting and visualization, technical data design and analysis, or both. The role supports clinical and operational areas such as finance, HR, pharmacy and nursing.
+
+Responsibilities:
+- Work on one to two projects at a time, ideally for a single business stakeholder
+- Help define project charters and scope with managers and the business
+- Gather business requirements
+- Identify data sources and define technical data design requirements
+- Create visualization wireframes, dashboards and visualizations using BI tools
+- Write SQL queries to build data sources
+- Coordinate QA with internal teams
+- Contribute to analytic assets used across the institute
+
+Qualifications:
+- Bachelor's degree in a STEM field plus one year of relevant experience, or a STEM master's degree
+- Preferred: experience with Tableau and Clarity data models (healthcare data)
+- Tableau certification within six months of hire
+- Proficiency in SQL and BI tools such as Tableau; strong communication and analytical skills; attention to detail
+Apply on the Dana-Farber careers site.
